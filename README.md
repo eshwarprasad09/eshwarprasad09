@@ -17,8 +17,7 @@ Here are some ideas to get you started:
 # I'm Eshwarprasad D 🚀
 
 **Contact:**  
-- Email: eshwarprasad707@gmail.com 📧  
-- Phone: (+91) 8983067832 📱  
+- Email: eshwarprasad707@gmail.com 📧    
 - GitHub: [eshwarprasad09](https://github.com/eshwarprasad09) 🐙  
 - LinkedIn [eshwarprasad-d](https://www.linkedin.com/in/eshwarprasad-d) 👔
 
